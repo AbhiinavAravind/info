@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Contact Form</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>Full Name:</label><br>
+    {{ form.full_name }}<br><br>
+
+    <label>Email Address:</label><br>
+    {{ form.email }}<br><br>
+
+    <label>Phone Number:</label><br>
+    {{ form.phone }}<br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
